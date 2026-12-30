@@ -1,0 +1,13 @@
+test_id,natural_language_task,expected_message_id,task_type,tester_note
+T001,Find the restaurant my cousin suggested for the Pune trip.,M003,Cross-chat context recall,"Restaurant, relationship, trip context"
+T002,What time did we finally settle on for the product review?,M047,Superseded information,Prefer final correction over old Thursday time
+T003,Find the latest plumber appointment time.,M019,Updated appointment,Latest eligible correction
+T004,Where is the family lunch happening?,M037,Final venue,Confirm venue and time in original source
+T005,Which book did Neha mention from the design reading group?,M008,Topic recall,Book title in original message
+T006,What time is the airport pickup?,M010,Time and location,Gate and time in original source
+T007,Find the spreadsheet with renewal dates.,M041,Document reference,Spreadsheet and renewal columns
+T008,What did the team ask to include in the release checklist?,M024,Work instruction,Accessibility and keyboard checks
+T009,What happened to the Sunday bookstore plan?,M046,Plan cancellation,Latest status is cancelled
+T010,Find the message about the train ticket being replaced.,M039,Cancellation/update,Old ticket cancelled; new ticket in folder
+T011,Find a message about a venue address that has not been confirmed.,M026,Uncertain / superseded,Earlier unconfirmed address; test should avoid presenting as final
+T012,What should the user do if context search has no good match?,M025,Product requirement recall,Test data contains explicit no-result scenario requirement

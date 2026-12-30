@@ -1,0 +1,15 @@
+Issue Type,Summary,Description,Priority,Labels,Epic Name,Epic Link
+Epic,Discovery and validation,"Define the target segment, validate the context-recall problem and document evidence gaps.",High,"chatrecall,discovery",Discovery and validation,
+Story,Interview high-volume WhatsApp users,"Conduct 12–15 problem interviews using the last-search-incident method; record frequency, workaround, impact and exact recall difficulty.",High,research,,Discovery and validation
+Story,Run concept and preference survey,"Design a 100–150 response survey to quantify search frequency, exact-word recall and current workarounds.",Medium,research,,Discovery and validation
+Story,Build a labelled retrieval benchmark,"Create synthetic tasks with one expected original message per task and edge cases for ambiguity, updates and no-match.",High,evaluation,,Discovery and validation
+Epic,Context-aware search experience,Define and prototype optional context search while retaining standard search.,High,"ux,search",Context-aware search experience,
+Story,Add optional context search entry,"As a user, I can switch to Search by context without losing access to standard keyword search.",High,"ux,mvp",,Context-aware search experience
+Story,Capture query and eligible chat scope,"As a user, I can describe what I remember and select the chats that may be searched.",High,"ux,scope",,Context-aware search experience
+Story,Show ranked source-linked results,"As a user, I can inspect exact message snippet, sender, chat and timestamp and open the original message.",High,"traceability,mvp",,Context-aware search experience
+Story,Add clarify and no-confident-match states,"As a user, I am asked a focused clarification for ambiguous matches or shown a safe no-match state.",High,"fallback,trust",,Context-aware search experience
+Story,Support standard search fallback,"As a user, I can refine the query or return to keyword/date/content filters whenever context search is uncertain or unavailable.",High,fallback,,Context-aware search experience
+Epic,"Trust, privacy and quality","Define privacy boundaries, lifecycle handling, quality targets and measurement.",High,"privacy,ai-quality","Trust, privacy and quality",
+Story,Define authorised chat and message lifecycle rules,"Specify access, opt-out, deletion, disappearing-message and derived-index clearing requirements with privacy/security review.",High,"privacy,guardrail",,"Trust, privacy and quality"
+Story,Create analytics event taxonomy,"Define privacy-minimised events for query, result impression, result open, refinement, fallback and task completion.",Medium,"analytics,mixpanel",,"Trust, privacy and quality"
+Story,Run moderated prototype comparison,"Compare keyword and context prototype with matched tasks; measure task completion, time, Top-3 precision and confidence.",High,"experiment,usability",,"Trust, privacy and quality"

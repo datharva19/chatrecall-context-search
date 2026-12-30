@@ -1,0 +1,49 @@
+message_id,chat_id,chat_name,sender,sent_at,message_text,content_type,tags,is_eligible
+M001,C001,Pune Trip Planning,Riya,2026-10-12 18:20,"For the Pune weekend, Vaishali near FC Road is worth trying. Their South Indian breakfast is good.",text,"restaurant,food,pune,trip,recommendation",1
+M002,C001,Pune Trip Planning,Karan,2026-10-12 18:34,Let's keep Saturday morning free for breakfast before we visit the museum.,text,"pune,trip,breakfast,saturday",1
+M003,C002,Family Group,Aditi,2026-10-13 20:12,My cousin recommended Cafe Goodluck for bun maska when we were discussing Pune.,text,"restaurant,food,pune,cousin,recommendation",1
+M004,C001,Pune Trip Planning,Riya,2026-10-14 09:05,"If Vaishali is crowded, we can try the other place near Deccan.",text,"restaurant,food,pune,alternative",1
+M005,C003,Work Team,Nikhil,2026-10-16 14:10,Can we move the product review to Thursday at 3:30 PM?,text,"meeting,product review,thursday,time",1
+M006,C003,Work Team,Meera,2026-10-16 14:14,Thursday 3:30 PM works for me. I will send the updated invite.,text,"meeting,product review,thursday,time,confirmation",1
+M007,C004,Apartment Residents,Sameer,2026-10-18 11:45,The plumber can come on Monday between 10 and 12. Please confirm if someone is home.,text,"home,plumber,monday,appointment,time",1
+M008,C005,College Friends,Neha,2026-10-20 19:05,I found the book we discussed: The Design of Everyday Things. The library has two copies.,text,"book,library,recommendation",1
+M009,C006,Project Discussion,Arjun,2026-10-22 16:15,The prototype review checklist is in the shared document. Please check the empty states too.,text,"prototype,review,checklist,document",1
+M010,C007,Travel Group,Isha,2026-10-23 08:40,"For the airport pickup, let's meet outside Gate 2 at 6:15 AM.",text,"travel,airport,pickup,gate,time",1
+M011,C008,Family Group,Aditi,2026-10-25 12:00,"The restaurant we went to in Pune last time was Cafe Goodluck, not Vaishali.",text,"restaurant,pune,family,correction",1
+M012,C003,Work Team,Meera,2026-10-27 17:30,"Correction: the review is Friday at 3:30 PM, not Thursday. Calendar invite updated.",text,"meeting,product review,friday,time,correction",1
+M013,C009,Finance Circle,Rohit,2026-10-29 13:05,The annual subscription comparison is in the spreadsheet I shared yesterday.,text,"subscription,spreadsheet,finance",1
+M014,C010,Weekend Plans,Karan,2026-11-01 21:10,Let's meet at the bookstore cafe at 5 PM on Sunday.,text,"meetup,bookstore,cafe,sunday,time",1
+M015,C003,Work Team,Nikhil,2026-11-03 09:30,The final product review is Friday at 3:30 PM. Please use the updated invite.,text,"meeting,product review,friday,time,final",1
+M016,C001,Pune Trip Planning,Karan,2026-11-04 13:00,I saved the museum location in the trip note. It is close to the old city.,text,"pune,trip,museum,location",1
+M017,C006,Project Discussion,Meera,2026-11-05 10:10,The latest version of the onboarding flow is in the Figma review link.,text,"project,onboarding,figma,design",1
+M018,C007,Travel Group,Isha,2026-11-08 20:25,The cab booking is confirmed for 6:15 AM. Driver details will arrive separately.,text,"travel,cab,pickup,time,confirmation",1
+M019,C004,Apartment Residents,Sameer,2026-11-10 08:15,"The plumber visit is postponed to Tuesday, 11 AM. Please ignore the earlier Monday slot.",text,"home,plumber,tuesday,appointment,time,correction",1
+M020,C005,College Friends,Neha,2026-11-12 18:40,I also found a review of The Design of Everyday Things in the reading group notes.,text,"book,review,reading",1
+M021,C009,Finance Circle,Rohit,2026-11-15 11:55,I shared the spreadsheet with the annual plan comparison and renewal dates.,text,"subscription,spreadsheet,renewal,finance",1
+M022,C010,Weekend Plans,Aditi,2026-11-16 19:30,Could we shift the bookstore cafe plan to 5:30 PM?,text,"meetup,bookstore,cafe,sunday,time,change",1
+M023,C002,Family Group,Riya,2026-11-18 12:25,"For Pune food, try the place near Deccan that has good South Indian breakfast.",text,"restaurant,food,pune,breakfast,deccan",1
+M024,C003,Work Team,Arjun,2026-11-20 15:20,Please add the accessibility review and keyboard navigation checks to the next release checklist.,text,"accessibility,release,checklist",1
+M025,C006,Project Discussion,Nikhil,2026-11-21 17:00,The user test should include one ambiguous search and one no-result scenario.,text,"user testing,search,ambiguous,no result",1
+M026,C008,Family Group,Sameer,2026-11-22 09:45,I will send the updated address after confirming the venue.,text,"venue,address,update",1
+M027,C008,Family Group,Sameer,2026-11-22 10:05,"Confirmed: the family lunch is at the Riverside Hall, 1 PM Sunday.",text,"family lunch,venue,address,time,final",1
+M028,C010,Weekend Plans,Karan,2026-11-24 08:10,"The bookstore cafe opens at 10 AM, so 5 PM should be fine.",text,"meetup,bookstore,cafe,opening",1
+M029,C007,Travel Group,Neha,2026-11-25 06:30,The train departure changed to 7:20 AM. Check the new ticket before leaving.,text,"travel,train,departure,time,correction",1
+M030,C009,Finance Circle,Meera,2026-11-26 12:00,The renewal decision is pending. Let's compare the two-year cost before confirming.,text,"subscription,renewal,finance,decision",1
+M031,C001,Pune Trip Planning,Aditi,2026-11-27 16:20,The museum is closed on Monday. We should go on Saturday instead.,text,"pune,trip,museum,opening,change",1
+M032,C002,Family Group,Riya,2026-11-28 14:35,I think Cafe Goodluck was the bun maska place my cousin mentioned.,text,"restaurant,pune,bun maska,cousin",1
+M033,C003,Work Team,Meera,2026-11-30 10:40,The release retrospective is at 4 PM on Wednesday.,text,"meeting,retrospective,wednesday,time",1
+M034,C006,Project Discussion,Arjun,2026-12-02 18:05,The product requirements draft now includes fallback behaviour and privacy settings.,text,"PRD,requirements,fallback,privacy",1
+M035,C004,Apartment Residents,Aditi,2026-12-04 09:20,The electrician is coming Friday afternoon to check the hallway lights.,text,"home,electrician,friday,appointment",1
+M036,C005,College Friends,Karan,2026-12-06 17:45,Has anyone read Inspired by Marty Cagan? I want to borrow a copy.,text,"book,product management,reading",1
+M037,C008,Family Group,Neha,2026-12-08 12:10,Sunday lunch at Riverside Hall is confirmed for 1 PM. This replaces the earlier venue idea.,text,"family lunch,venue,time,final,correction",1
+M038,C010,Weekend Plans,Isha,2026-12-10 13:55,The Sunday plan is still 5:30 PM at the bookstore cafe.,text,"meetup,bookstore,cafe,sunday,time,final",1
+M039,C007,Travel Group,Rohit,2026-12-12 20:15,The new train ticket is in the travel folder. The old ticket is cancelled.,text,"travel,train,ticket,folder,cancelled",1
+M040,C003,Work Team,Nikhil,2026-12-14 09:00,Let's keep the first 10 minutes for the search flow demo and the rest for feedback.,text,"meeting,search,demo,feedback",1
+M041,C009,Finance Circle,Arjun,2026-12-16 16:05,"The spreadsheet compares annual and monthly billing, with renewal dates in column D.",text,"subscription,spreadsheet,billing,renewal",1
+M042,C001,Pune Trip Planning,Meera,2026-12-18 19:50,We should take the early train and keep Saturday morning for breakfast near FC Road.,text,"pune,trip,train,breakfast,fc road",1
+M043,C004,Apartment Residents,Sameer,2026-12-20 08:25,The electrician visit is moved to Saturday at 2 PM. The Friday slot is cancelled.,text,"home,electrician,saturday,appointment,time,correction",1
+M044,C006,Project Discussion,Riya,2026-12-22 14:45,"For prototype feedback, ask users to find a message they remember by situation rather than wording.",text,"prototype,user research,context search",1
+M045,C002,Family Group,Aditi,2026-12-24 18:30,Cafe Goodluck is the place with bun maska; Vaishali was the breakfast alternative.,text,"restaurant,pune,bun maska,vaishali,clarification",1
+M046,C010,Weekend Plans,Karan,2026-12-25 20:05,The bookstore cafe plan is cancelled. Let's decide another weekend.,text,"meetup,bookstore,cafe,cancelled",1
+M047,C003,Work Team,Meera,2026-12-26 12:15,The final review invite is Friday 3:30 PM. The Thursday time in the old message is outdated.,text,"meeting,product review,friday,time,final,correction",1
+M048,C008,Family Group,Rohit,2026-12-27 10:00,Please keep the Riverside Hall booking message; it has the confirmed venue and time.,text,"family lunch,venue,booking,confirmation",1
